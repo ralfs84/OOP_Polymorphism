@@ -21,3 +21,12 @@ object the reference remains as product as it is never changed.
 Final price: 380.00 \
 Total: 589.50
 
+## LAB 9
+### Reflection 
+1. "Extends" is use for extending a class while "implements" is used for implementing an interface.
+2. Invoice is not a subclass of class product because an invoice is not a product, extending product classes could work to display text but could lead to confusion. 
+Book and Invoice can implement printable because it is an interface
+3. java rejects first.calculatePrice() because Printable does not have a calculatePrice() method.
+4. The loop in DisplayService gets passed an ArrayList which stores the references to any object implementing Printable.
+5. The error that I observed was " Class 'Invoice' must either be declared abstract or implement abstract method 'getDisplayText()' in 'Printable' ", this occurred as you have to implement all the methods of an interface in an inheriting class . 
+6. Customer could be added without modifying DisplayService because a for loop that goes through all elements in an array list is utilized to print text instead of printing each object manually e.g. "System.out.println(1.getDisplayText());"
